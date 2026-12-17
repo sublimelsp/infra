@@ -513,3 +513,5 @@ repos:
     description: Smoke test for sublime_asyncio library
   workflows:
     description: Shared GitHub workflows
+    required_status_checks:
+    - Lint and type check
